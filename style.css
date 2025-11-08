@@ -1,0 +1,19 @@
+body{
+    text-align: center;
+      background: linear-gradient(
+        90deg,
+        rgba(230, 67, 55, 0.88) 10%,
+        rgba(10, 63, 110, 1) 47%,
+        rgba(153, 141, 49, 1) 78%
+    );
+}
+.heading{
+    color:rgb(209, 8, 8);
+    font-family: "Stack Sans Headline", sans-serif;
+    font-size: 20px;
+
+}
+.para{
+    font-family: "Stack Sans Headline", sans-serif;
+    font-size: medium;
+}
